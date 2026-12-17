@@ -1,119 +1,126 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta name="google-site-verification" content="i7hl7jwqV2LZU-EQG_0Mye8NyCC03lFiSpX-rVI52hE" />
-  <link rel="stylesheet" type="text/css" href="style.css">
-  <title>Anton Isopoussu</title>
-  <meta name="google-site-verification" content="i7hl7jwqV2LZU-EQG_0Mye8NyCC03lFiSpX-rVI52hE" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="i7hl7jwqV2LZU-EQG_0Mye8NyCC03lFiSpX-rVI52hE">
+<meta name="description" content="Anton Isopoussu: machine learning researcher and mathematician in London.">
+<title>Anton Isopoussu</title>
 <style>
-a:link {color:#30627B;}    
-a:visited {color:#30627B;} 
-h1 {color:30627B;}
-h2 {color:30627B;}
-h3 {color:30627B;}
-a {text-decoration: none}
+  :root { --accent: #30627B; --ink: #1f2328; --muted: #5f6670; --rule: #dde1e5; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; max-width: 46rem; padding: 3rem 1.25rem 4rem;
+    font: 17px/1.6 Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+    color: var(--ink); background: #fff;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { display: flex; gap: 1.75rem; align-items: center; flex-wrap: wrap; margin-bottom: 2rem; }
+  header img { width: 9rem; height: 9rem; object-fit: cover; border-radius: 50%; }
+  h1 { font-size: 2rem; font-weight: normal; margin: 0 0 0.25rem; }
+  .tagline { color: var(--muted); margin: 0 0 0.6rem; }
+  .links { margin: 0; font-size: 0.95rem; }
+  .links a + a::before { content: "·"; color: var(--muted); margin: 0 0.5rem; display: inline-block; }
+  h2 {
+    font-size: 1.1rem; font-weight: normal; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: 0.3rem; margin: 2.5rem 0 1rem;
+  }
+  h3 { font-size: 1rem; font-style: italic; font-weight: normal; color: var(--muted); margin: 1.5rem 0 0.5rem; }
+  p { margin: 0 0 1rem; }
+  ul.pubs { list-style: none; padding: 0; margin: 0; }
+  ul.pubs li { margin: 0 0 0.9rem; }
+  .title { display: block; }
+  .meta { color: var(--muted); font-size: 0.92rem; }
+  .note { color: var(--muted); font-size: 0.92rem; font-style: italic; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: 0.85rem; }
+  @media (max-width: 520px) { body { padding-top: 1.5rem; font-size: 16px; } header img { width: 7rem; height: 7rem; } }
 </style>
 </head>
+<body>
 
-<H2>Anton Isopoussu</H2>
+<header>
+  <img src="data/headshot.jpg" alt="Anton Isopoussu">
+  <div>
+    <h1>Anton Isopoussu</h1>
+    <p class="tagline">Machine learning researcher and mathematician, London</p>
+    <p class="links">
+      <a href="mailto:anton.isopoussu@gmail.com">Email</a><a href="cv.pdf">CV</a><a href="https://github.com/aisopous">GitHub</a><a href="kstability.html">Which manifolds are cscK?</a>
+    </p>
+  </div>
+</header>
 
-<p>Email: anton.isopoussu (&#945) gmail.com &middot; <a href="cv.pdf">CV (PDF)</a></p>
+<h2>About</h2>
 
-<br>
-<IMG SRC="data/image.png" width=250>
+<p>I am a Staff Applied Research Scientist at <a href="https://www.unlikely.ai/">Unlikely AI</a>. I work on turning complex documents into executable logic, so that a question gets an answer with a traceable chain of reasoning behind it. This means reasoning engines for defeasible deontic logic, LLM agents that write and repair formal theories from source text, and training language models with those theories as feedback.</p>
 
-<p> I work as a Staff Applied Research Scientist at Unlikely AI. My work focuses on using AI to solve problems where a mere answer is not enough. I primarily explore techniques which can be thought of exploration of program space by thinking of a reasoned output from a machine learning model as an executable program. The methods are commonly based on combining generative and classical AI in creative ways. <br></p>
+<p>Before that, at Invenia Labs, I built probabilistic forecasting models for North American electricity markets and worked on distributionally robust decisions for portfolio allocation and model selection. The models were kept current with Bayesian updating, active learning and daily retraining.</p>
 
-<p>Previously, at Invenia Labs I worked on novel forecasting methods for high dimensional, heavy tailed data.  <br></p>
+<p>At Nokia Bell Labs Cambridge, in <a href="https://www.fahim-kawsar.net/">Fahim Kawsar</a>'s group, I co-led research on learning under distribution shift: domain adaptation for sensing and speech systems. Earlier, in the Advanced Research Labs at Nokia Technologies, I worked on machine learning for image processing, biometrics and sensing, including deployment on embedded hardware.</p>
 
-<p>I was a Senior Research Scientist at Nokia Bell Labs Cambridge, led by <a href="https://www.fahim-kawsar.net/">Fahim Kawsar</a>, where our group worked on Ubiquitous Computing and Human-computer interaction. My own work mainly focused on machine learning under dataset shift.<br></p>
+<p>I did my PhD in mathematics at the University of Cambridge (Churchill College), supervised by <a href="https://mscsuic.github.io/juliusross/">Julius Ross</a>, on the K-stability of flag bundles: when does a bundle of flag varieties carry a canonical Kähler metric? Before that I did Part III of the Mathematical Tripos at Cambridge, and my BSc and MSc at Helsinki University of Technology (now Aalto University), where I worked with <a href="https://math.aalto.fi/~khpelton/">Kirsi Peltonen</a> on contact and quasiregular geometry. I still work on this mathematics, and new papers are listed below.</p>
 
-<p>I worked as a Senior Researcher as part of the Advanced Research Labs at <a href="https://www.nokia.com/networks/technologies/">Nokia Technologies</a>, where I worked on various applications of machine learning in image processing, biometrics and sensing.<br></p>
+<h2>Mathematics</h2>
 
-<p>I did my PhD in mathematics at the University of Cambridge (Churchill College), supervised by <a href="https://mscsuic.github.io/juliusross/">Julius Ross</a>. My thesis was on K-stability of relative flag varieties, specialising in algebraic geometry and geometric analysis. Prior to that I completed Part III of the Mathematical Tripos at Cambridge and my BSc and MSc in mathematics at Helsinki University of Technology (now Aalto University), where I worked with <a href="https://math.aalto.fi/~khpelton/">Kirsi Peltonen</a> on contact and quasiregular geometry.</p>
-<span class="style1">
-
-<h3>Papers</h3>
-<h4>Machine learning and sensing</h4>
-
-<a href="https://arxiv.org/abs/2609.10123" class="style2">If It's Not Buggy, Don't Fix It: On the Dynamics of Iterative Bug-fixing with LLMs</a> (with Wang-Lin, X., Mahon, L.) NeurIPS 2026 Workshop on Interpreting Agent Behavior (IAB), 2026
-<br>
-
-<a href="https://arxiv.org/abs/2512.22213" class="style2">On the Existence and Behavior of Secondary Attention Sinks</a> (with Wong, J. T. H., Zhang, C., Mahon, L., Luk, W., Zhao, Y.) ICLR 2026 Workshop on Unifying Concept Representation Learning (UCRL), 2026
-<br>
-
-<a href="fruda_tpds.pdf" class="style2"> Fruda: Framework for distributed adversarial domain adaptation
-</a> (with Gan, S., Mathur, A. Kawsar, F., Berthouze, N., Lane. N. D. ) IEEE Transactions on Parallel and Distributed Systems 33.11, 2021
-<br>
-
-<a href="chang_imwut2020.pdf" class="style2"> A Systematic Study of Unsupervised Domain Adaptation for Robust Human-Activity Recognition
-</a> (with Chang, Y., Mathur, A., Song, J., Kawsar, F.) Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, 2020
-<br>
-
-<a href="cmliot2019.pdf" class="style2"> Unsupervised Domain Adaptation for Robust Sensory Systems</a> (with Mathur, A., Berthouze, N., Lane, N.D., Kawsar, F.) CML-IoT 2019, Ubicomp 2019.
-<br>
-
-<a href="40_CameraReadySubmission_mlsys_neurips.pdf" class="style2"> Distributed Asynchronous Domain Adaptation: Towards Making Domain Adaptation More Practical in Real-World Systems.
-</a> (with Gan, S., Mathur, A., Berthouze, N., Lane, N. D., Kawsar, F.) Workshop on Systems for ML at NeurIPS, 2019
-<br>
-
-<a href="icmla2019.pdf" class="style2">   FlexAdapt: Flexible cycle-consistent adversarial domain adaptation. 
-</a> (with Mathur, A., Kawsar, F., Berthouze, N. B., Lane, N. D.) IEEE International Conference On Machine Learning And Applications (ICMLA), 2019
-<br>
-
-<a href="ipsn19.pdf" class="style2">Mic2Mic: using cycle-consistent generative adversarial networks to overcome microphone variability in speech systems</a> (with Akhil Mathur, Fahim Kawsar, Nicholas Lane, Nadia Berthouze) Proceedings of the 18th International Conference on Information Processing in Sensor Networks. ACM, 2019.
-
-<br>
-<a href="1810.04302.pdf" class="style2">On Tracking the Physicality of Wi-Fi: A Subspace Approach </a> (with Alloulah, M., Kawsar, F., Min, C.), IEEE Access 7, 2019.
-<br>
-<a href="hasca18.pdf" class="style2">On Robustness of Cloud Speech APIs: An Early Characterization</a> (with Akhil Mathur, Fahim Kawsar, Robert Smith, Lane, N.D., Berthouze, N.) ACM, Ubicomp 2018.
-<br>
-<a href="cpd18.pdf" class="style2">On Indoor Human Sensing Using Commodity Radar</a> (with Alloulah, M., Kawsar, F.) ACM, Ubicomp 2018
-<br>
-<h4>Mathematics</h4>
-<a href="thesis.pdf" class="style2">K-stability of relative flag varieties</a> PhD Thesis (my advisor was <a href="https://mscsuic.github.io/juliusross/">J. Ross</a>) <a href="http://www.dpmms.cam.ac.uk">Department of Pure
-Mathematics and Mathematical Statistics</a> University of Cambridge (2015)
-<br>
-<a href="filtrations.pdf" class="style2">Tensor operations, convex bodies and K-stability</a> (2015)
-<br>
-<a href="flags.pdf" class="style2">K-stability of relative flag varieties</a> (2014)
-<br>
-<a href="uniformisation.pdf" class="style2">Uniformization theorem for flag varieties</a> (2014)
-<br>
-<a href="conductivity.pdf" class="style2">Quasiregular maps and the conductivity equation on the Heisenberg group </a> (with K. Peltonen and J. Tyson) Contemporary Mathematics 590 (2013)
-<br>
-<a href="x-pentominoes.pdf" class="style2">Computing the domination number of grid graphs</a> (with S. Alanko, S. Crevals, P. Östergård, V. Pettersson) E-JC 18 (2011)
-<br>
-
-<a href="Dippa.pdf" class="style2">Heisenberg Group as a Sub-Riemannian Manifold</a> Masters Thesis. Helsinki University of Technology (2011)
-<br><br>
+<ul class="pubs">
+  <li><a class="title" href="papers/schur-powers-flag-bundles.pdf">Duistermaat–Heckman Chern characters of Schur powers and K-stability of generalised flag bundles</a>
+    <span class="meta">Preprint. Over a curve, the flag bundle of an unstable bundle is K-unstable for every polarisation, and a flag bundle is cscK if and only if the underlying principal bundle is polystable.</span></li>
+  <li><a class="title" href="papers/futaki-mabuchi-creases.pdf">The Futaki–Mabuchi pairing on flag bundles over curves, and irrational creases over products of curves</a>
+    <span class="meta">Preprint. Extremal vector fields on flag bundles, and a fivefold whose crease polynomial has a double zero at 2 − √2.</span></li>
+  <li><a class="title" href="papers/fano-flag-bundles-delta.pdf">Stability thresholds of Fano flag bundles and Casimir volumes</a>
+    <span class="meta">Preprint. Fujita–Li invariants of Schubert divisors via Casimirs, and δ for Fano bundles over P².</span></li>
+  <li><a class="title" href="papers/tensor-operations-filtrations.pdf">Tensor operations, convex bodies and K-stability</a>
+    <span class="meta">Preprint. Interpolating test configurations between polarisations; the K-unstable locus is open in the rational ample cone.</span></li>
+</ul>
 
 
-<h3>Service</h3>
-I review for NeurIPS and <a href="https://imwut.acm.org/">IMWUT</a>.
 
-<script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
+<ul class="pubs">
+  <li><a class="title" href="kstability.html">Which manifolds are cscK?</a>
+    <span class="meta">A map of which examples carry constant scalar curvature Kähler metrics, depending on which results and observations you accept.</span></li>
+  <li><a class="title" href="thesis.pdf">K-stability of relative flag varieties</a>
+    <span class="meta">PhD thesis, University of Cambridge, 2015. <a href="https://arxiv.org/abs/1307.7638">arXiv:1307.7638</a></span></li>
+  <li><a class="title" href="conductivity.pdf">Quasiregular maps and the conductivity equation in the Heisenberg group</a>
+    <span class="meta">With K. Peltonen and J. T. Tyson. Contemporary Mathematics 590, 2013.</span></li>
+  <li><a class="title" href="x-pentominoes.pdf">Computing the domination number of grid graphs</a>
+    <span class="meta">With S. Alanko, S. Crevals, P. Östergård and V. Pettersson. Electronic Journal of Combinatorics 18(1), 2011.</span></li>
+  <li><a class="title" href="Dippa.pdf">Heisenberg group as a sub-Riemannian manifold</a>
+    <span class="meta">Master's thesis, Helsinki University of Technology, 2009.</span></li>
+</ul>
 
-</script>
+<h2>Machine learning</h2>
 
-<script type="text/javascript">
+<ul class="pubs">
+  <li><a class="title" href="https://openreview.net/pdf?id=mepwC8CxKx">If it's not buggy, don't fix it: on the dynamics of iterative bug-fixing with LLMs</a>
+    <span class="meta">With X. Wang-Lin and L. Mahon. NeurIPS 2026 Workshop on Interpreting Agent Behavior.</span></li>
+  <li><a class="title" href="https://openreview.net/pdf?id=2DmhKvGLSC">On the existence and behavior of secondary attention sinks</a>
+    <span class="meta">With J. T. H. Wong, C. Zhang, L. Mahon, W. Luk and Y. Zhao. ICLR 2026 Workshop on Unifying Concept Representation Learning.</span></li>
+  <li><a class="title" href="fruda_tpds.pdf">FRuDA: framework for distributed adversarial domain adaptation</a>
+    <span class="meta">With S. Gan, A. Mathur, N. Bianchi-Berthouze, N. D. Lane and F. Kawsar. IEEE Transactions on Parallel and Distributed Systems 33(11), 2021.</span></li>
+  <li><a class="title" href="https://arxiv.org/abs/2106.15178">Deep inertial navigation using continuous domain adaptation and optimal transport</a>
+    <span class="meta">With M. Alloulah and M. Arnold. arXiv:2106.15178, 2021.</span></li>
+  <li><a class="title" href="chang_imwut2020.pdf">A systematic study of unsupervised domain adaptation for robust human-activity recognition</a>
+    <span class="meta">With Y. Chang, A. Mathur, J. Song and F. Kawsar. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, 2020.</span></li>
+  <li><a class="title" href="40_CameraReadySubmission_mlsys_neurips.pdf">Distributed asynchronous domain adaptation: towards making domain adaptation more practical in real-world systems</a>
+    <span class="meta">With S. Gan, A. Mathur, N. Bianchi-Berthouze, N. D. Lane and F. Kawsar. Workshop on Systems for ML at NeurIPS, 2019.</span></li>
+  <li><a class="title" href="cmliot2019.pdf">Unsupervised domain adaptation for robust sensory systems</a>
+    <span class="meta">With A. Mathur, N. Bianchi-Berthouze, N. D. Lane and F. Kawsar. CML-IoT at UbiComp, 2019.</span></li>
+  <li><a class="title" href="ipsn19.pdf">Mic2Mic: using cycle-consistent generative adversarial networks to overcome microphone variability in speech systems</a>
+    <span class="meta">With A. Mathur, F. Kawsar, N. Bianchi-Berthouze and N. D. Lane. ACM/IEEE IPSN, 2019.</span></li>
+  <li><a class="title" href="icmla2019.pdf">FlexAdapt: flexible cycle-consistent adversarial domain adaptation</a>
+    <span class="meta">With A. Mathur, F. Kawsar, N. Bianchi-Berthouze and N. D. Lane. IEEE ICMLA, 2019.</span></li>
+  <li><a class="title" href="1810.04302.pdf">On tracking the physicality of Wi-Fi: a subspace approach</a>
+    <span class="meta">With M. Alloulah, C. Min and F. Kawsar. IEEE Access 7, 2019.</span></li>
+  <li><a class="title" href="hasca18.pdf">On robustness of cloud speech APIs: an early characterization</a>
+    <span class="meta">With A. Mathur, F. Kawsar, R. Smith, N. D. Lane and N. Bianchi-Berthouze. UbiComp workshops, 2018.</span></li>
+  <li><a class="title" href="cpd18.pdf">On indoor human sensing using commodity radar</a>
+    <span class="meta">With M. Alloulah and F. Kawsar. UbiComp workshops, 2018.</span></li>
+</ul>
 
-_uacct = "UA-383524-1";
+<h2>Service</h2>
 
-urchinTracker();
+<p>Reviewer for NeurIPS and <a href="https://imwut.acm.org/">IMWUT</a>. Co-inventor on seven patent families in machine learning, domain adaptation, sensing and wireless systems.</p>
 
-</script>
-
-</span>
-
-</br>
-
-</font>
 
 </body>
-
 </html>
-
-
-
-
-
