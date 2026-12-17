@@ -534,7 +534,7 @@ const KS = (() => {
     for (const c of D.cases) {
       const g = el("g", { class: "dot", tabindex: 0, role: "button", "aria-label": c.short }, svg);
       const halo = el("g", { class: "halo" }, g);
-      halo.appendChild(rc.circle(0, 0, 19, { stroke: OCHRE, strokeWidth: 2, roughness: 0.9, seed: hash(c.id) % 997 + 1 }));
+      halo.appendChild(rc.circle(0, 0, 12, { stroke: OCHRE, strokeWidth: 1.2, roughness: 0.3, seed: hash(c.id) % 997 + 1 }));
       const shape = el("g", { class: "shape" }, g);
       const label = txt(g, 10, 4, c.short, { size: fs });
       const title = el("title", {}, g);
@@ -550,8 +550,9 @@ const KS = (() => {
     if (d.r === r) return;
     d.r = r;
     const [fill, stroke] = REGION_STYLE[r], seed = hash(c.id) % 997 + 1;
-    d.shape.replaceChildren(LAND.rc.circle(0, 0, 11, { fill, fillStyle: "solid", stroke, strokeWidth: 1.5, roughness: 1, seed }));
-    if (r === "contra") d.shape.appendChild(LAND.rc.path("M0,-5.5 A5.5,5.5 0 0 1 0,5.5 Z", { fill: RED, fillStyle: "solid", stroke: "none", roughness: 0.6, seed }));
+    const hollow = fill === "#fff";
+    d.shape.replaceChildren(el("circle", { cx: 0, cy: 0, r: hollow ? 2.6 : 3, fill, stroke: hollow ? stroke : "none", "stroke-width": hollow ? 1.1 : 0 }));
+    if (r === "contra") d.shape.appendChild(el("path", { d: "M0,-3 A3,3 0 0 1 0,3 Z", fill: RED, stroke: "none" }));
     d.g.dataset.fill = fill;
     d.g.dataset.split = r === "contra" ? "1" : "";
   }
